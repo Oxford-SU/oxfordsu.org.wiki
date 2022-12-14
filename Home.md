@@ -9,7 +9,7 @@ Here you will find simple, accessible instructions for working on oxfordsu.org.
 
 ## How to use:
 
-* Accordions
+* [accordions](https://github.com/Oxford-SU/oxfordsu.org/wiki/Accordions)
 * 
 
 ## Design patterns on the website:
