@@ -38,7 +38,7 @@ If you trust the other site to be accurate, and believe the link will still work
 
 ***
 
-# If you have answered those questions and still believe a new page is necessary, here is how you creaete it
+### If you have answered those questions and still believe a new page is necessary, here is how you create it
 
 ## Creating the page
 
