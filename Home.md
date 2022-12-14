@@ -8,24 +8,24 @@ Our website is provided by MSL, and many of the most common tasks are explained 
 * Bespoke JavaScript codes that power features such as accordions or on-brand pop-ups
 * Bespoke content types and widgets that power features such as Minutes archives and Officer blogs
 
-## Common tasks:
+## Common tasks
 
 * Creating a [new page](https://github.com/Oxford-SU/oxfordsu.org/wiki/Creating-a-new-page)
 * Creating a blog or news article
 
-## How to use:
+## How to use
 
 * [Accordions](https://github.com/Oxford-SU/oxfordsu.org/wiki/Accordions)
 * 
 
-## Design patterns on the website:
+## Design patterns on the website
 
 * How the Advice pages work
 * How the Officer pages work
 * How the A to Zs work
 * How Elections work
 
-## Website maintenance:
+## Website maintenance
 
 * Flowmapp of website structure (accurate as of December 2022)
 
