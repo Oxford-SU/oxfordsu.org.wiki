@@ -48,7 +48,7 @@ Your new web page should naturally fall within one of the website’s sections, 
 
 ![image](https://user-images.githubusercontent.com/119948648/207596467-310ee340-3760-4351-850d-3eb5233b4661.png)
 
-Less often, the page will fall naturally into one of the sections in our website footer:
+Less often, the page will fall naturally into one of the sections in the website footer:
 
 ![image](https://user-images.githubusercontent.com/119948648/207596641-d2601b7a-f517-46f0-8a84-824ae698c115.png)
 
@@ -59,33 +59,20 @@ If you pick a good top-level menu, take a look at its second-level menu options.
 
 ![image](https://user-images.githubusercontent.com/119948648/207596874-a98339c8-6853-4381-a2d7-0fb520a3ecbd.png)
 
-
 Pick either a top- or second-level page to be the ‘parent’ of your new page.
 
-Try not to make any page that is a ‘child’ of the homepage itself.
+**Try not to make any page that is a ‘child’ of the homepage itself.**
 
 Once you’ve picked a parent, go to that page, then:
 
 1. Hover over the pen icon
+
+
 1. Select ‘Add child page’
-
-
-
-
-For ‘Page name’, this is actually a chunk of the new page’s URL. Write something short, separated by hyphens. Leave out little words like ‘in’, ‘to’, ‘of’, ‘the’ etc.
-
-
-
-
-For ‘Page title’, type in what you want to be written here on the new page. 
-
-
-
-
-Leave the page type as ‘normal’.
-
-
-Click ‘Create page’.
+1. 'Page name' - is how you determine that new page’s URL. Write something short, separated by hyphens. Leave out little words like ‘in’, ‘to’, ‘of’, ‘the’ etc.
+1. ‘Page title’ is what will appear in things like tab headers or search engine results. Type in what you want to be written here on the new page. 
+1. Leave the page type as ‘normal’, unless you know already you are creating a page of a different type.
+1. Click ‘Create page’.
 
 Your new webpage has now been created, empty and ready for your content.
 
