@@ -1,1 +1,1 @@
-This Wiki is managed by the Comms Team. If you have any questions or requests, please contact [the Comms Team](mailto:commsmanager@ousu.ox.ac.uk).
+This Wiki is managed by the Oxford SU Comms Team. If you have any questions or requests, please contact [the Comms Team](mailto:commsmanager@ousu.ox.ac.uk).
