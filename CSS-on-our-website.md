@@ -2,6 +2,15 @@ CSS ([Cascading Style Sheets](https://en.wikipedia.org/wiki/CSS)) is the program
 
 A beginner's knowledge of CSS is assumed from here on.
 
+## Oxford SU's CSS practices
+
+* Don't manage CSS at the page level, unless you have to
+* Re-use and recycle. Don't design new CSS classes and elements when existing ones will suffice.
+* Document! Write down what you're doing and where. Leave comments in the CSS.
+* Keep .css files few and clean. 
+
+
+
 ## Local layers
 CSS can be added at the level of one individual page at a time. This is done via the CSS tab in the Content section of that page's editing area.
 
