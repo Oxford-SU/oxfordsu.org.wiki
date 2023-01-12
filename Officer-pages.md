@@ -1,6 +1,6 @@
 The Officer pages follow a set template, for consistency and to simplify the presentation of officer pledges and updates using MSL's widgets.
 
-As of January 2023 each page has two widgets, {newslist} and {newslistpledges}. These are both `newslist `type widgets.
+As of January 2023 each page has two widgets, {newslist} and {newslistpledges}. These are both `newslist` type widgets.
 
 ![image](https://user-images.githubusercontent.com/63597895/212078340-3deeda02-a2cf-471d-82d9-e5d99c85c5d9.png)
 
