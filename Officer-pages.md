@@ -2,6 +2,9 @@ The Officer pages follow a set template, for consistency and to simplify the pre
 
 As of January 2023 each page has two widgets, {newslist} and {newslistpledges}. These are both `newslist `type widgets.
 
+![image](https://user-images.githubusercontent.com/63597895/212078340-3deeda02-a2cf-471d-82d9-e5d99c85c5d9.png)
+
+
 ## Officer blogs
 {newslist} delivers officer blogs (articles, etc - these are all the same, under the hood).
 
@@ -16,3 +19,8 @@ This widget displays articles from the Organisation of the associated officer - 
 
 This widget displays articles from the SU Work Organisation. It further filters those articles by tag, showing only the SU Work articles that are tagged with the role of that officer - for example, with the vpaa tag for the VPAA.
 ![image](https://user-images.githubusercontent.com/63597895/212078026-814b9ade-326d-48a9-a93f-8a9209a88746.png)
+
+
+## Newslist design
+Both widgets use the same `newslist` wrapper div CSS class. 
+![image](https://user-images.githubusercontent.com/63597895/212078408-05b8d5ba-fb80-4d67-a787-b4e21bc495bf.png)
