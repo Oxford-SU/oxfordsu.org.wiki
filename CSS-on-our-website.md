@@ -10,6 +10,11 @@ A beginner's knowledge of CSS is assumed from here on.
 * Keep .css files few and clean. 
 
 
+## Our key CSS files
+* global.css - delivers the majority of brand-guided styling
+* navigation.css - delivers the menu, and guides its behaviour on different screens and devices
+* officer_page.css - delivers the look & feel of the officer blog and pledge widgets
+
 
 ## Local layers
 CSS can be added at the level of one individual page at a time. This is done via the CSS tab in the Content section of that page's editing area.
