@@ -21,7 +21,7 @@ Our website is provided by MSL, and many of the most common tasks are explained 
 ## Design patterns on the website
 
 * How the Advice pages work
-* How the Officer pages work
+* [How the Officer pages work](https://github.com/Oxford-SU/oxfordsu.org/wiki/Officer-pages)
 * How the A to Zs work
 * How Elections work
 
