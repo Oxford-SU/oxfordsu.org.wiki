@@ -15,7 +15,7 @@ CSS can be added at the level of one individual page at a time. This is done via
 
 
 ## External layers
-The absolute basics of our website's CSS is defined somewhere completely out of our control. Like all MSL sites, and a big chunk of the internet overall, we rely on Bootstrap ([website](https://getbootstrap.com/), [wiki](https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)) for our base layer of CSS.
+The absolute basics of our website's CSS is defined somewhere completely out of our control. Like all MSL sites, and a big chunk of the internet overall, we rely on Bootstrap ([website](https://getbootstrap.com/), [wiki](https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework))) for our base layer of CSS.
 
 
 
