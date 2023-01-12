@@ -24,6 +24,7 @@ Our website is provided by MSL, and many of the most common tasks are explained 
 * [How the Officer pages work](https://github.com/Oxford-SU/oxfordsu.org/wiki/Officer-pages)
 * How the A to Zs work
 * How Elections work
+* How our CSS works
 
 ## Website maintenance
 
