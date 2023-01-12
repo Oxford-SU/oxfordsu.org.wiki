@@ -11,9 +11,10 @@ A beginner's knowledge of CSS is assumed from here on.
 
 
 ## Our key CSS files
-* global.css - delivers the majority of brand-guided styling
+* [global.css](https://github.com/Oxford-SU/oxfordsu.org/blob/main/global.css) - delivers the majority of brand-guided styling
 * navigation.css - delivers the menu, and guides its behaviour on different screens and devices
-* officer_page.css - delivers the look & feel of the officer blog and pledge widgets
+* [officer_page.css](https://github.com/Oxford-SU/oxfordsu.org/blob/main/officer_page.css) - delivers the look & feel of the officer blog and pledge widgets
+* [resource_style.css](https://github.com/Oxford-SU/oxfordsu.org/blob/main/resource_style.css) - delivers the look & feel of external links such as on the Governing Documents page
 
 
 ## Local layers
