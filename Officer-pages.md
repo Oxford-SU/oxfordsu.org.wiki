@@ -24,3 +24,5 @@ This widget displays articles from the SU Work Organisation. It further filters 
 ## Newslist design
 Both widgets use the same `newslist` wrapper div CSS class. 
 ![image](https://user-images.githubusercontent.com/63597895/212078408-05b8d5ba-fb80-4d67-a787-b4e21bc495bf.png)
+
+As of January 2023, the `newslist `CSS is defined in the officer-page.css file. This means a tweak to that CSS specification will affect all `newslist` widgets that are set to use the _newslist _CSS class.
