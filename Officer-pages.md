@@ -27,3 +27,10 @@ Both widgets use the same `newslist` wrapper div CSS class.
 ![image](https://user-images.githubusercontent.com/63597895/212078408-05b8d5ba-fb80-4d67-a787-b4e21bc495bf.png)
 
 As of January 2023, the `newslist` CSS is defined in the [officer-pages.css](https://github.com/Oxford-SU/oxfordsu.org/blob/main/officer_page.css) file. This means a tweak to that CSS specification will affect all `newslist` widgets that are set to use the 'newslist' CSS class.
+
+### Known issues
+* The notch on the lower right of the square is missing.
+
+### Development ideas
+
+* Discontinue the SU Work organisation, and instead use <Officer> Organisation articles tagged 'pledge' to power `newslistpledges`.
