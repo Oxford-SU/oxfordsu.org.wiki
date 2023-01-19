@@ -21,14 +21,6 @@ Widget content
 
 _Once you've drafted the content..._
 
-<details open>
-<summary>1. Create the page</summary>
-<br>
-    1. Create a new child page of the Training & Resource page
-
-    ![image](https://user-images.githubusercontent.com/63597895/213486332-3afcbc7b-a965-4119-aef4-eefb0faf9c50.png)
-</details>
-
 1. Create the page
 
     1. Create a new child page of the Training & Resource page
