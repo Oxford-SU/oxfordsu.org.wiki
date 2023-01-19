@@ -12,6 +12,12 @@ The landing page uses a `groupinglist` widget. This widget displays a set of MSL
 
 Widget content
 
+<details open>
+<summary>Want to ruin the surprise?</summary>
+<br>
+Well, you asked for it!
+</details>
+
 ***
 
 
