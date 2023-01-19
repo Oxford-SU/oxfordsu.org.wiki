@@ -15,8 +15,10 @@ The landing page uses a `groupinglist` widget. This widget displays a set of MSL
 ### How to add a new resource
 
 1. Create the page
+
     1. Create a new child page of the Training & Resource page
     1. test
+
 1. test
 
 
