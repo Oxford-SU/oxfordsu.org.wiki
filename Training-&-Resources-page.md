@@ -25,6 +25,12 @@ Well, you asked for it!
 
 _Once you've drafted the content..._
 
+<details open>
+<summary>1. Create the page</summary>
+<br>
+Well, you asked for it!
+</details>
+
 1. Create the page
 
     1. Create a new child page of the Training & Resource page
