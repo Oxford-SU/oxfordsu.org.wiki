@@ -8,7 +8,11 @@ ADDITIONALLY, each 'item' of training has an MSL group created for it
 
 The landing page uses a `groupinglist` widget. This widget displays a set of MSL groups of a specific category - in this case, `resource `- and shows them in alphabetical order.
 
-How to add a new resource
+
+***
+
+
+### How to add a new resource
 
 1. Create a new child page of the Training & Resource page
 1. Give it 
