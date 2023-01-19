@@ -12,11 +12,7 @@ The landing page uses a `groupinglist` widget. This widget displays a set of MSL
 
 Widget content
 
-<details open>
-<summary>Want to ruin the surprise?</summary>
-<br>
-Well, you asked for it!
-</details>
+
 
 ***
 
@@ -28,7 +24,9 @@ _Once you've drafted the content..._
 <details open>
 <summary>1. Create the page</summary>
 <br>
-Well, you asked for it!
+    1. Create a new child page of the Training & Resource page
+
+    ![image](https://user-images.githubusercontent.com/63597895/213486332-3afcbc7b-a965-4119-aef4-eefb0faf9c50.png)
 </details>
 
 1. Create the page
