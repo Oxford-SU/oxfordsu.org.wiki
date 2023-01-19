@@ -19,9 +19,15 @@ _Once you've drafted the content..._
 1. Create the page
 
     1. Create a new child page of the Training & Resource page
+
     ![image](https://user-images.githubusercontent.com/63597895/213486332-3afcbc7b-a965-4119-aef4-eefb0faf9c50.png)
 
+    1. Add a page name and page title (try not to use the word 'training' in the title)
+
+    ![image](https://user-images.githubusercontent.com/63597895/213486585-e612209f-42cd-471b-8e16-fa1400cb62ca.png)
+
     1. 
+
 
 1. test
 
