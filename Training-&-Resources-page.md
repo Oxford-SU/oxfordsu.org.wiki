@@ -8,6 +8,9 @@ ADDITIONALLY, each 'item' of training has an MSL group created for it
 
 The landing page uses a `groupinglist` widget. This widget displays a set of MSL groups of a specific category - in this case, `resource `- and shows them in alphabetical order.
 
+### How the widget works
+
+Widget content
 
 ***
 
