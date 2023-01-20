@@ -24,6 +24,19 @@ The majority of the page's content comes from a `groupinglist` widget.
 
 # The widget
 
+The widget is a standard groupinglist widget. 
+
+Its full specifications are:
+
+| **Information type** | **Description** |
+ — — | — -
+| Organisation | Resource Hub |
+| Include entire subtree? | Yes |
+| Type filter | Resource |
+| X | Y |
+
+
+
 This index is implemented as follows:
 
 Each 'item' of training is a **child page** of the Training & Resource page. (These pages can have child pages of their own, if needed).
