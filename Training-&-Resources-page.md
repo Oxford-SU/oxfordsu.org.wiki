@@ -12,11 +12,15 @@ It is an example of the central oxfordsu.org design pattern known as **"White Bu
 
 
 # How the page works
-# Topic Subtitle 1
-# Topic Subtitle 2
-# Topic Subtitle 3
 
-It is an example of the central oxfordsu.org design pattern known as **"White Button"**: the use of 'organisations' to enable searchable, visually-appealing lists of items (people, clubs, advice articles, campaigns, etc.).
+The Training & Resources landing page is a `normal page` that uses the `Sidebar` template.
+
+It does have page-specific CSS and JavaScript; these power the filter bar and the search bar.
+
+There is some normally-implemented text at the top, as well as a button.
+
+The majority of the page's content comes from a `groupinglist` widget.
+
 
 This index is implemented as follows:
 
@@ -25,6 +29,12 @@ Each 'item' of training is a **child page** of the Training & Resource page. (Th
 ADDITIONALLY, each 'item' of training has an MSL group created for it
 
 The landing page uses a `groupinglist` widget. This widget displays a set of MSL groups of a specific category - in this case, `resource `- and shows them in alphabetical order.
+
+
+# Topic Subtitle 1
+# Topic Subtitle 2
+# Topic Subtitle 3
+
 
 ### How the widget works
 
