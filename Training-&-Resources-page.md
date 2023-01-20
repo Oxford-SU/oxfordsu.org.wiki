@@ -1,6 +1,6 @@
 The [Training & Resources page](https://oxford-dev.ukmsl.net/get-involved/resources/) page is a searchable, filterable index of various training materials created by different parts of the SU.
 
-It is an example of the central oxfordsu.org design pattern known as **"White Button"**: the use of 'organisations' to enable searchable, visually-appealing lists of items (people, clubs, advice articles, campaigns, etc).
+It is an example of the central oxfordsu.org design pattern known as [White Button](https://github.com/Oxford-SU/oxfordsu.org/wiki/Design-patterns#green-button): the use of 'organisations' to enable searchable, visually-appealing lists of items (people, clubs, advice articles, campaigns, etc).
 
 ***
 
