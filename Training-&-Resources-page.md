@@ -1,11 +1,17 @@
 The [Training & Resources page](https://oxford-dev.ukmsl.net/get-involved/resources/) page is a searchable, filterable index of various training materials created by different parts of the SU.
 
-# Page contents
-1. [Topic Title](#Topic-Title)
+It is an example of the central oxfordsu.org design pattern known as **"White Button"**: the use of 'organisations' to enable searchable, visually-appealing lists of items (people, clubs, advice articles, campaigns, etc).
+
+***
+
+# Managing the Training & Resource page
+1. [How the page works](#How-the-page-works)
 2. [Topic subtitle](#Topic-subtitle-1)
 3. [Topic subsubtitle](#Topic-subtitle-2)
 4. [Topic subsubsubsubtitle](#Topic-subtitle-3)
-# Topic Title
+
+
+# How the page works
 ## Topic Subtitle 1
 ### Topic Subtitle 2
 #### Topic Subtitle 3
