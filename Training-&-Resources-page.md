@@ -12,9 +12,9 @@ It is an example of the central oxfordsu.org design pattern known as **"White Bu
 
 
 # How the page works
-## Topic Subtitle 1
-### Topic Subtitle 2
-#### Topic Subtitle 3
+# Topic Subtitle 1
+# Topic Subtitle 2
+# Topic Subtitle 3
 
 It is an example of the central oxfordsu.org design pattern known as **"White Button"**: the use of 'organisations' to enable searchable, visually-appealing lists of items (people, clubs, advice articles, campaigns, etc.).
 
