@@ -49,8 +49,8 @@ Its full specifications are:
 | Show logo image  | Yes  |
 | Logo image width  | 400  |
 | Logo image height  | 400  |
-| Logo resizing  | ResizeHeigh  |
-| Logo fill colour  | <blank>  |
+| Logo resizing  | ResizeHeight  |
+| Logo fill colour  | <blank> |
 | Wrapper div ID  | `filterlist`  |
 | Wrapper div CSS class  | `grouplist squares-groups`  |
 
