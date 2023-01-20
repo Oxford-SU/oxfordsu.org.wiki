@@ -6,7 +6,7 @@ It is an example of the central oxfordsu.org design pattern known as **"White Bu
 
 # Managing the Training & Resource page
 1. [How the page works](#How-the-page-works)
-2. [Topic subtitle](#Topic-subtitle-1)
+2. [The widget](#The-widget)
 3. [Topic subsubtitle](#Topic-subtitle-2)
 4. [Topic subsubsubsubtitle](#Topic-subtitle-3)
 
@@ -21,6 +21,8 @@ There is some normally-implemented text at the top, as well as a button.
 
 The majority of the page's content comes from a `groupinglist` widget.
 
+
+# The widget
 
 This index is implemented as follows:
 
