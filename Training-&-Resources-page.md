@@ -27,6 +27,11 @@ The majority of the page's content comes from a `groupinglist` widget.
 The widget is a standard groupinglist widget. 
 
 Its full specifications are:
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
 
 | **Information type** | **Description** |
  — — | — -
