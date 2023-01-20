@@ -27,18 +27,17 @@ The majority of the page's content comes from a `groupinglist` widget.
 The widget is a standard groupinglist widget. 
 
 Its full specifications are:
-| First Header  | Second Header |
+| Setting  | Choice |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Organisation  | Resource Hub  |
+| Include entire subtree?  | Yes  |
+| Type filter  | Resource  |
+| Attribute filter  | <blank>  |
+| Show listing description?  | No  |
+| Show organisation name  | No |
+| Use other name  | No  |
 
 
-| **Information type** | **Description** |
- — — | — -
-| Organisation | Resource Hub |
-| Include entire subtree? | Yes |
-| Type filter | Resource |
-| X | Y |
 
 
 
