@@ -33,10 +33,11 @@ It will later be forked or overwritten to focus on the new site.
 
 1. Upload all of the reports and documents to the page, via the link button on the page editor. This has to be done one at a time. 
 
-1. Update the content to match the agenda, papers and timelines of the new Council meeting.
+1. Update the content to match the agenda, papers, links and timelines of the new Council meeting.
 
     1. This is _incredibly fiddly_ on the website's own editing area, directly in the HTML.
-    1. It will be _much _less fiddly on the new website, but not completely smooth.
+    1. It will be _much_ less fiddly on the new website, but not completely smooth.
     1. Here's one I made earlier.
 
-1. 
+
+1. **If there will be online votes cast by Council members**, a referenda will need to be created.
