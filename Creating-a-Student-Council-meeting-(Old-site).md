@@ -40,4 +40,15 @@ It will later be forked or overwritten to focus on the new site.
     1. Here's one I made earlier.
 
 
-1. **If there will be online votes cast by Council members**, a referenda will need to be created.
+1. **If there will be online votes cast by Council members**, a referenda will need to be created. 
+
+    1. This is done in MSL's back end, [accessible here](https://www.oxfordsu.org/admin/referenda/). 
+    1. Assuming the electorate is the same as last week's Council, the referenda settings are:
+        1. Title: Votes 23ht3w
+        1. Organisation: Student Council
+        1. Motion group organisation: _I think I know what this will be but will need some confirmation._
+        1. The rest can be derived from [looking at the past meeting's settings](https://www.oxfordsu.org/admin/referenda/motiongroups/422).
+
+1. Test the page - check all the links, etc.
+
+    1. You've been saving regularly this whole time, right? Right?
