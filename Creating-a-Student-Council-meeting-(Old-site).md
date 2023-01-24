@@ -4,5 +4,10 @@ It will later be forked or overwritten to focus on the new site.
 
 Key ingredients
 
-* Complete agenda
-* * Officer
+* Complete* set of papers
+    * Agenda
+    * Minutes of last meeting
+    * Officer reports
+    * Motions
+    * Other reports
+    * Appendices
