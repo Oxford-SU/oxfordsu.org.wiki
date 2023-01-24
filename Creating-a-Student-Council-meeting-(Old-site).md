@@ -37,7 +37,7 @@ It will later be forked or overwritten to focus on the new site.
 
     1. This is _incredibly fiddly_ on the website's own editing area, directly in the HTML.
     1. It will be _much_ less fiddly on the new website, but not completely smooth.
-    1. Here's one I made earlier.
+    1. [Here's one I made earlier](https://github.com/Oxford-SU/oxfordsu.org/blob/main/archive/23ht3w.html).
 
 
 1. **If there will be online votes cast by Council members**, a referenda will need to be created. 
