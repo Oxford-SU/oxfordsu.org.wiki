@@ -27,5 +27,10 @@ It will later be forked or overwritten to focus on the new site.
 
 1. **Name the page** using the year/term/week code - so for the third meeting of the Hilary term of 2023, it's 23ht3w.
 
-1. Copy/paste in the HTML and CSS from a previous Council meeting's page
+1. **Copy/paste in the HTML and CSS** from a previous Council meeting's page
     1. You can find these at [oldcouncilpage.html](https://raw.githubusercontent.com/Oxford-SU/oxfordsu.org/main/archive/oldcouncilpage.html) and [oldcouncilpage.css](https://raw.githubusercontent.com/Oxford-SU/oxfordsu.org/main/archive/oldcouncilpage.css), for simplicity.
+
+1. Update the content to match the agenda, papers and timelines of the new Council meeting.
+    1. This is _incredibly fiddly_ on the website's own editing area, directly in the HTML.
+    1. It will be _much _less fiddly on the new website, but not completely smooth.
+    1. Here's one I made earlier.
