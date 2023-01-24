@@ -2,7 +2,7 @@ This is a step-by-step guide to creating a Student Council meeting on the old si
 
 It will later be forked or overwritten to focus on the new site.
 
-Key ingredients
+## Key ingredients
 
 * Complete set of papers
     * Agenda
@@ -19,3 +19,10 @@ Key ingredients
     * Details of who 'owns' motions etc
 
 * Council meeting page template
+
+## Step by step
+
+1. Create a child page of the [Student Council page](https://www.oxfordsu.org/representation/student-council/) page
+    1. Note that this page is not currently used as the landing page for Council; instead another, very similar, page is used. This discrepancy has been sorted in the new site, so don't worry about it for now.
+1. Name the page using the year/term/week code - so for the third meeting of the Hilary term of 2023, it's 23ht3w.
+1. 
