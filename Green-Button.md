@@ -43,6 +43,7 @@ Then, wrap ALL of the items in another `<div></div>`. Give that `div` the class 
 
 ```css
 /* This is the wrapper for multiple green buttons */
+
 <div class="green_button_section">
     (All the individual items)
 </div>
@@ -54,7 +55,9 @@ A worked version, without pictures
 
 ```css
 /* This is the wrapper for multiple green buttons */
+
 <div class="green_button_section">
+
     /* This is the wrapper for one individual green button */
     <div class="green_button">
         <h2>
@@ -62,12 +65,14 @@ A worked version, without pictures
         </h2>
     </div>
 
+
     /* This is the wrapper for the next individual green button */
     <div class="green_button">
         <h2>
             <a href="<Link URL here>">Example Text #2</a>
         </h2>
     </div>
+
 </div>
 ```
 That will give you:
