@@ -1,5 +1,8 @@
 Green Button is a sitewide design pattern. Alongside White Button and Pink Button, it visually guides the user to take a particular action.
 
+![image](https://user-images.githubusercontent.com/63597895/214583085-b8202fbc-940a-409b-9c10-b02a54917eeb.png)
+_Green Button in use on an Advice article, to link to external resources and websites._
+
 # When to use it
 
 Green Button is for linking to simple resources - such as:
