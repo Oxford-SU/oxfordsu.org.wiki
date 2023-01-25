@@ -16,7 +16,8 @@ You don't need to add any page-specific CSS.
 
 Without pictures:
 
-`<div class="green_button_section">
+'''
+<div class="green_button_section">
 <div class="green_button">
 <h2><a href="/pageassets/your-union/trustee-board/TB-Minutes-12.11.21.pdf">21 May 2019</a></h2>
 </div>
@@ -24,8 +25,8 @@ Without pictures:
 <div class="green_button">
 <h2><a href="/pageassets/your-union/trustee-board/TB-Minutes-12.11.21.pdf">15 November 2019</a></h2>
 </div>
-</div>`
-
+</div>
+'''
 
 ## Examples of Green Button in action
 
