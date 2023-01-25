@@ -106,8 +106,18 @@ Just add in some text wrapped in a `<h6>` tag.
 </div>
 ```
 
+That will give you:
+![image](https://user-images.githubusercontent.com/63597895/214581813-0da0328e-715c-400b-ace7-d2a64830f642.png)
 
-## Examples of Green Button in action
+
+### Green Button with image
+
+That will give you:
+![image](https://user-images.githubusercontent.com/63597895/214581660-66b0386d-5844-4d7d-8653-c1ce080fedbf.png)
+
+
+***
+# Examples of Green Button in action
 
 ![image](https://user-images.githubusercontent.com/63597895/214572763-75b23030-7ee5-4528-9f48-74e13abb509f.png)
 ![image](https://user-images.githubusercontent.com/63597895/214572875-6e82a29a-d6cd-4786-9a26-1b803dab25e6.png)
