@@ -107,12 +107,29 @@ Just add in some text wrapped in a `<h6>` tag.
 ```
 
 That will give you:
+
 ![image](https://user-images.githubusercontent.com/63597895/214581813-0da0328e-715c-400b-ace7-d2a64830f642.png)
 
 
 ### Green Button with image
 
+To add an image, place it (in an `img` tag) before the first bit of text.
+
+```css
+<div class="green_button">
+
+    <img alt="" src="/pageassets/representation/sabbatical-officers/president/10.png" style="width: 100%; height: 100%;" />
+
+        <h2>Michael-Akolade Ayodeji</h2>
+
+        <h6>Sabbatical Trustee</h6>
+
+</div>
+```
+
+
 That will give you:
+
 ![image](https://user-images.githubusercontent.com/63597895/214581660-66b0386d-5844-4d7d-8653-c1ce080fedbf.png)
 
 
