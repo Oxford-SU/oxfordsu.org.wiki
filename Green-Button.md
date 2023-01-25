@@ -36,13 +36,13 @@ Without pictures:
 <div class="green_button_section">
     <div class="green_button">
         <h2>
-            <a href="/pageassets/your-union/trustee-board/TB-Minutes-12.11.21.pdf">21 May 2019</a>
+            <a href="<Link URL here>">Example Text #1</a>
         </h2>
     </div>
 
     <div class="green_button">
         <h2>
-            <a href="/pageassets/your-union/trustee-board/TB-Minutes-12.11.21.pdf">15 November 2019</a>
+            <a href="<Link URL here>">Example Text #2</a>
         </h2>
     </div>
 </div>
