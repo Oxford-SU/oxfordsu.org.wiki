@@ -73,6 +73,8 @@ A worked version, without pictures
         </h2>
     </div>
 
+/* Need more than two green buttons? Here is where you can add in as many more as you like */
+
 </div>
 ```
 That will give you:
