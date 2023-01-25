@@ -30,7 +30,9 @@ Then, wrap ALL of the items in another `<div></div>`. Give that `div` the class 
 </div>
 ```
 
-Without pictures:
+***
+
+A worked version
 
 ```css
 <div class="green_button_section">
@@ -47,6 +49,10 @@ Without pictures:
     </div>
 </div>
 ```
+That will give you:
+![image](https://user-images.githubusercontent.com/63597895/214576751-b1c02473-d21c-4728-932f-091d0ad0d423.png)
+
+
 
 ## Examples of Green Button in action
 
