@@ -13,6 +13,7 @@ Green Button is for linking to simple resources - such as:
 * Image (optional)
 * Main header
 * Sub header
+* Link
 
 The background colour, hover behaviour, and row/column behaviour across different screen sizes are set at the site-wide level.
 
@@ -24,6 +25,9 @@ Key points:
 * Every _individual_ green button is created by one usage of `<div class="green_button">`.
 * Every _group_ of green buttons is created by wrapping all of the individual ones in a `<div class="green_button_section">`.
 * If you have multiple groups of Green Buttons on one page, they each need their own `<div class="green_button_section">` wrapper.
+* The main header uses an <h2> tag
+* The subheader uses an <h6> tag
+* Any other <h> tag within a Green Button will not work properly.
 
 ## Step by step
 
