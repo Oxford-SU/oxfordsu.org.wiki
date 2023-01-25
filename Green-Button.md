@@ -37,11 +37,12 @@ Whatever you want to be in a green button, wrap that in a `div` with the `green_
 <div class="green_button"> content here </div>
 ```
 
-Make a new div for each green button - so if you have five documents, you'll have `<div class="green_button">` five times. 
+Make a new div for each green button - so if you have five documents for which you are creating links, you will use `<div class="green_button">` five times. 
 
 Then, wrap ALL of the items in another `<div></div>`. Give that `div` the class `green_button_section`:
 
 ```css
+/** This is the wrapper for multiple green buttons *//
 <div class="green_button_section">
     (All the individual items)
 </div>
