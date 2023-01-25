@@ -31,6 +31,8 @@ The background colour, hover behaviour, and row/column behaviour across differen
 
 ## Step by step
 
+### The basic Green Button
+
 Whatever you want to be in a green button, wrap that in a `div` with the `green_button` class:
 
 ```css
@@ -83,6 +85,26 @@ That will give you:
 
 
 ***
+
+### Green Button with sub header
+
+Just add in some text wrapped in a `<h6>` tag.
+
+```css
+<div class="green_button">
+    <h2>
+        <a href="https://www.ox.ac.uk/students/welfare/peersupport/finding-peer-supporter">Find a peer supporter</a>
+
+/* Use these line breaks to make text line up properly across buttons that have text of different lengths. */
+        <br />
+        <br />
+    </h2>
+
+/* Here's the h6 text: */
+    <h6>ox.ac.uk</h6>
+
+</div>
+```
 
 
 ## Examples of Green Button in action
