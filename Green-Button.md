@@ -10,6 +10,24 @@ Green Button is for linking to simple resources - such as:
 
 ## How to use it
 
+Key points:
+
+You don't need to add any page-specific CSS.
+
+Without pictures:
+
+`<div class="green_button_section">`
+`<div class="green_button">`
+`<h2><a href="/pageassets/your-union/trustee-board/TB-Minutes-12.11.21.pdf">21 May 2019</a></h2>`
+`</div>`
+
+`<div class="green_button">`
+`<h2><a href="/pageassets/your-union/trustee-board/TB-Minutes-12.11.21.pdf">15 November 2019</a></h2>`
+`</div>`
+`</div>`
+
+
+## Examples of Green Button in action
 
 ![image](https://user-images.githubusercontent.com/63597895/214572763-75b23030-7ee5-4528-9f48-74e13abb509f.png)
 ![image](https://user-images.githubusercontent.com/63597895/214572875-6e82a29a-d6cd-4786-9a26-1b803dab25e6.png)
