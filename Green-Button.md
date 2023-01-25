@@ -30,7 +30,7 @@ Make a new div for each green button - so if you have five documents, you'll hav
 Then, wrap ALL of the items in another `<div></div>`. Give that `div` the class `green_button_section`:
 
 ```css
-<div class="green_button_section>
+<div class="green_button_section">
     (All the individual items)
 </div>
 ```
