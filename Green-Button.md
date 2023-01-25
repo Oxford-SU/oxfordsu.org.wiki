@@ -20,6 +20,8 @@ Whatever you want to be in a green button, wrap that in a `div` with the `green_
 <div class="green_button"> content here </div>
 ```
 
+Make a new div for each green button - so if you have five documents, you'll have `<div class="green_button">` five times. 
+
 Without pictures:
 
 ```css
