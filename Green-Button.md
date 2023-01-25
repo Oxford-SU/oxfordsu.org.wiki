@@ -12,7 +12,10 @@ Green Button is for linking to simple resources - such as:
 
 Key points:
 
-You don't need to add any page-specific CSS. 
+* You don't need to add any page-specific CSS. 
+* Every _individual_ green button is created by one usage of `<div class="green_button">`.
+* Every _group_ of green buttons is created by wrapping all of the individual ones in a `<div class="green_button_section">`.
+* If you have multiple groups of Green Buttons on one page, they each need their own `<div class="green_button_section">` wrapper.
 
 Whatever you want to be in a green button, wrap that in a `div` with the `green_button` class:
 
