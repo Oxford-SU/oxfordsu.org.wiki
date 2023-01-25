@@ -42,7 +42,7 @@ Make a new div for each green button - so if you have five documents for which y
 Then, wrap ALL of the items in another `<div></div>`. Give that `div` the class `green_button_section`:
 
 ```css
-/** This is the wrapper for multiple green buttons *//
+/* This is the wrapper for multiple green buttons */
 <div class="green_button_section">
     (All the individual items)
 </div>
@@ -53,13 +53,16 @@ Then, wrap ALL of the items in another `<div></div>`. Give that `div` the class 
 A worked version, without pictures
 
 ```css
+/* This is the wrapper for multiple green buttons */
 <div class="green_button_section">
+    /* This is the wrapper for one individual green button */
     <div class="green_button">
         <h2>
             <a href="<Link URL here>">Example Text #1</a>
         </h2>
     </div>
 
+    /* This is the wrapper for the next individual green button */
     <div class="green_button">
         <h2>
             <a href="<Link URL here>">Example Text #2</a>
