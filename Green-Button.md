@@ -1,6 +1,6 @@
 Green Button is a sitewide design pattern. Alongside White Button and Pink Button, it visually guides the user to take a particular action.
 
-## When to use it
+# When to use it
 
 Green Button is for linking to simple resources - such as:
 
@@ -8,7 +8,15 @@ Green Button is for linking to simple resources - such as:
 * A third-party website (for example, linking from our page on mitigating circumstances to the University's own page on mitigating circumstances)
 * Listing members of a group that rarely changes (for example, Trustee Board members)
 
-## How to use it
+# What makes up a Green Button
+
+* Image (optional)
+* Main header
+* Sub header
+
+The background colour, hover behaviour, and row/column behaviour across different screen sizes are set at the site-wide level.
+
+# How to use it
 
 Key points:
 
