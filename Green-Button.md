@@ -17,6 +17,8 @@ Key points:
 * Every _group_ of green buttons is created by wrapping all of the individual ones in a `<div class="green_button_section">`.
 * If you have multiple groups of Green Buttons on one page, they each need their own `<div class="green_button_section">` wrapper.
 
+## Step by step
+
 Whatever you want to be in a green button, wrap that in a `div` with the `green_button` class:
 
 ```css
