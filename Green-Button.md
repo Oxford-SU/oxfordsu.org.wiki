@@ -14,7 +14,11 @@ Key points:
 
 You don't need to add any page-specific CSS. 
 
-Whatever you want to be in a green button, wrap that in a '<div class="green_button"> content here </div>'.
+Whatever you want to be in a green button, wrap that in a `div` with the `green_button` class:
+
+```css
+<div class="green_button"> content here </div>
+```
 
 Without pictures:
 
