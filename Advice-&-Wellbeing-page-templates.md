@@ -19,15 +19,19 @@ The following code snippets are inserted into the Public template area, when edi
 
 ```html
 <section class="news secNav tornPaper magentaBg">
-    <div class="container">
-        <div class="col">
-            <h3 style="margin-top: -30px;">If someone's life is in danger, call 999 immediately.</h3>
-            <h6 class="white">We make every effort to keep links to other websites up-to-date. If you spot a broken or incorrect link, please <a class="white" href="mailto:advice@oxfordsu.ox.ac.uk">let us know</a>.</h6>
-            </br>
-
-        </div>
+  <div class="container">
+    <div class="col">
+      <h3 style="margin-top: -30px">
+        If someone's life is in danger, call 999 immediately.
+      </h3>
+      <h6 class="white">
+        We make every effort to keep links to other websites up-to-date. If you
+        spot a broken or incorrect link, please
+        <a class="white" href="mailto:advice@oxfordsu.ox.ac.uk">let us know</a>.
+      </h6>
+      <br />
     </div>
+  </div>
 </section>
-
 
 ```
