@@ -2,7 +2,11 @@ Generally, we aim to have as few page templates in use as possible. That makes i
 
 One of the few exceptions is the template called `Sidebar with advice info`. 
 
-This is a Sidebar template with two modifications: magenta banners above and below the page content, with critical information for users who may be in distress.
+This is a `Sidebar` template with two modifications: magenta banners above and below the page content, with critical information for users who may be in distress.
+
+It's important that this warning be exactly the same on every single Advice page, which is why the content is defined at the page template level rather than on each page itself.
+
+Any page created as a child page of the Advice & Wellbeing landing page will inhereit
 
 # Examples
 
