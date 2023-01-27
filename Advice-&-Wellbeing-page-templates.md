@@ -6,7 +6,9 @@ This is a `Sidebar` template with two modifications: magenta banners above and b
 
 It's important that this warning be exactly the same on every single Advice page, which is why the content is defined at the page template level rather than on each page itself.
 
-Any page created as a child page of the Advice & Wellbeing landing page will inhereit
+Any page created as a child page of the Advice & Wellbeing landing page will inherit this template automatically. 
+
+If you do not want the banners to appear, go to the Style tab when editing the page, and choose your preferred template.
 
 # Examples
 
