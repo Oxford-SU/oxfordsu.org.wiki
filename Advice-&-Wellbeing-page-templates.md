@@ -4,10 +4,30 @@ One of the few exceptions is the template called `Sidebar with advice info`.
 
 This is a Sidebar template with two modifications: magenta banners above and below the page content, with critical information for users who may be in distress.
 
+# Examples
 
 | Screenshot      | Description |
 | ----------- | ----------- |
 | ![image](https://user-images.githubusercontent.com/63597895/215114322-b1e3fe40-8167-4dfe-aa49-7d333cc9f79c.png)      | Top banner (as of 27 January 2023)|
 | ![image](https://user-images.githubusercontent.com/63597895/215114384-63867f5e-231d-4e71-ac78-31b9bf9499d3.png)   | Bottom banner (as of 27 January 2023)        |
 
+# Updating this template
 
+The `Sidebar with advice info` template is within the `Oxford22` skin (as of January 2023, the only 'skin' on the website).
+
+The following code snippets are inserted into the Public template area, when editing the `Sidebar with advice info` template:
+
+```html
+<section class="news secNav tornPaper magentaBg">
+    <div class="container">
+        <div class="col">
+            <h3 style="margin-top: -30px;">If someone's life is in danger, call 999 immediately.</h3>
+            <h6 class="white">We make every effort to keep links to other websites up-to-date. If you spot a broken or incorrect link, please <a class="white" href="mailto:advice@oxfordsu.ox.ac.uk">let us know</a>.</h6>
+            </br>
+
+        </div>
+    </div>
+</section>
+
+
+```
