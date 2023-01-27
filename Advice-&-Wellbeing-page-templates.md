@@ -44,7 +44,7 @@ The following code snippets are inserted into the Public template area, when edi
 
 ### Banner below content
 
-```
+```html
 <section class="news secNav tornPaper magentaBg">
   <div class="container">
     <div class="col">
