@@ -17,6 +17,8 @@ The `Sidebar with advice info` template is within the `Oxford22` skin (as of Jan
 
 The following code snippets are inserted into the Public template area, when editing the `Sidebar with advice info` template:
 
+### Banner above content:
+
 ```html
 <section class="news secNav tornPaper magentaBg">
   <div class="container">
@@ -36,6 +38,7 @@ The following code snippets are inserted into the Public template area, when edi
 
 ```
 
+### Banner below content
 
 ```
 <section class="news secNav tornPaper magentaBg">
