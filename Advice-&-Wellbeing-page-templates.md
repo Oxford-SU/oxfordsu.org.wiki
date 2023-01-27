@@ -6,8 +6,7 @@ This is a Sidebar template with two modifications: magenta banners above and bel
 
 | Syntax      | Description |
 | ----------- | ----------- |
-| ![image](https://user-images.githubusercontent.com/63597895/215114322-b1e3fe40-8167-4dfe-aa49-7d333cc9f79c.png)      | Title       |
-| ![image](https://user-images.githubusercontent.com/63597895/215114384-63867f5e-231d-4e71-ac78-31b9bf9499d3.png)   | Text        |
+| ![image](https://user-images.githubusercontent.com/63597895/215114322-b1e3fe40-8167-4dfe-aa49-7d333cc9f79c.png)      | Top banner (as of 27 January 2023)|
+| ![image](https://user-images.githubusercontent.com/63597895/215114384-63867f5e-231d-4e71-ac78-31b9bf9499d3.png)   | Bottom banner (as of 27 January 2023)        |
 
-![image](https://user-images.githubusercontent.com/63597895/215114322-b1e3fe40-8167-4dfe-aa49-7d333cc9f79c.png)
-![image](https://user-images.githubusercontent.com/63597895/215114384-63867f5e-231d-4e71-ac78-31b9bf9499d3.png)
+
