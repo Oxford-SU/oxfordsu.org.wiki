@@ -35,3 +35,28 @@ The following code snippets are inserted into the Public template area, when edi
 </section>
 
 ```
+
+
+```
+<section class="news secNav tornPaper magentaBg">
+  <div class="container">
+    <div class="col">
+      <h1 style="margin-top: -30px">Contact advice</h1>
+      <h3>
+        <a class="white" href="mailto:advice@oxfordsu.ox.ac.uk"
+          >advice@oxfordsu.ox.ac.uk</a
+        >
+      </h3>
+      <h3 class="white">07436225637 / 07436225630</h3>
+      <h6 class="white">10:30 - 12:30 during term time (not fridays)</h6>
+      <h6 class="white">
+        If someone's life is in danger, call 999 immediately.
+      </h6>
+
+      <br />
+    </div>
+  </div>
+</section>
+
+
+```
