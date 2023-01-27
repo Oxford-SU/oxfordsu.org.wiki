@@ -67,3 +67,5 @@ The following code snippets are inserted into the Public template area, when edi
 
 
 ```
+
+To update the banner(s), edit the above sections of HTML accordingly, within the `Sidebar with advice info` template.
