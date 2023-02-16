@@ -19,6 +19,14 @@ The page contents are implemented as follows:
 
 
 
-Note that while Council documents are uploaded to the website so members can access them, this is not a long-term storage solution for such files. 
+Note that while Council documents are uploaded to the website so members can access them, this is not a long-term storage solution for such files.
+
+
+# Archive 
+
+The archive uses [Green Button](https://github.com/Oxford-SU/oxfordsu.org/wiki/Green-Button), nested within Accordions for each academic year.
+
+![image](https://user-images.githubusercontent.com/63597895/219337931-f6c0e8c5-9b01-49a9-bcdf-a5bd6f673e92.png)
+
 
 The SU operates a Sharepoint folder where important documents are stored in a future-proof, reliable manner. Any important file, such as Council or Board minutes, must be stored in this sharepoint as well as on the website.
