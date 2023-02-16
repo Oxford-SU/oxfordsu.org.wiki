@@ -13,7 +13,7 @@ The page contents are implemented as follows:
 | What is student council? | Simple text|
 | Link to page for next Council meeting| Pink Button |
 | Upcoming Student Council meetings | White Button widget showing events |
-| Steering Committee | Green Button |
+| Steering Committee | [Green Button](https://github.com/Oxford-SU/oxfordsu.org/wiki/Green-Button) |
 | Link archive of Council minutes | Pink Button |
 
 ## Index of upcoming meetings
