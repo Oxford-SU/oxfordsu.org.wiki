@@ -28,15 +28,18 @@ The archive uses [Green Button](https://github.com/Oxford-SU/oxfordsu.org/wiki/G
 
 <details><summary> 💡 Pro tip: how to make it much easier to edit Green Buttons within Accordions</summary> 
 
-Temporarily deactivate the CSS and JavaScript that powers the Accordions. This is done by:
+Accordions don't operate properly when you are editing the page, meaning their content is only editable in the 'source' - by directly editing the HTML. Not everyone is comfortable with this. 
+
+But there is a way to edit the contents of accordions. This is done by **temporarily** deactivating the CSS and JavaScript that powers the Accordions. This is done by:
 
 * Going to the CSS tab
-* Selecting all of the CSS
+* Selecting **all** of the CSS
 * Pressing Ctrl + / to 'comment out' all of the code (it should turn light grey)
 * Doing the same to the JavaScript
 * Saving the page - it will be temporarily non-functional to all users
 * Making the changes in the WYSIWYG editor
 * Reversing the above by using Ctrl + / on all CSS and Javascript again
+* Save and publish, and check on an incognito tab
 
 </display>
 
