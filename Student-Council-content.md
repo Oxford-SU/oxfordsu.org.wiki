@@ -18,6 +18,8 @@ The page contents are implemented as follows:
 
 
 
+***
+
 
 # Council meeting page template
 
@@ -57,6 +59,9 @@ But there is a way to edit the contents of accordions. This is done by **tempora
 * Save and publish, and check on an incognito tab
 
 </details>
+
+
+***
 
 
 ### Storing Council papers for the long term
