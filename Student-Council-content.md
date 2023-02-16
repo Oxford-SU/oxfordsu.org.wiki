@@ -19,7 +19,7 @@ The page contents are implemented as follows:
 
 
 
-Note that while Council documents are uploaded to the website so members can access them, this is not a long-term storage solution for such files.
+
 
 
 # Archive 
@@ -48,6 +48,8 @@ But there is a way to edit the contents of accordions. This is done by **tempora
 
 
 ### Storing Council papers for the long term
+
+Note that while Council documents are uploaded to the website so members can access them, this is not a long-term storage solution for such files.
 
 The SU operates a Sharepoint folder where important documents are stored in a future-proof, reliable manner. Documents should not be stored only on the website, as then they are vulnerable to being accidentally lost, deleted or overwritten as the website evolves.
 
