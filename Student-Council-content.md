@@ -41,7 +41,7 @@ But there is a way to edit the contents of accordions. This is done by **tempora
 * Reversing the above by using Ctrl + / on all CSS and Javascript again
 * Save and publish, and check on an incognito tab
 
-</display>
+</details>
 
 ![image](https://user-images.githubusercontent.com/63597895/219337931-f6c0e8c5-9b01-49a9-bcdf-a5bd6f673e92.png)
 
