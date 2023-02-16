@@ -25,6 +25,7 @@ Note that while Council documents are uploaded to the website so members can acc
 # Archive 
 
 The archive uses [Green Button](https://github.com/Oxford-SU/oxfordsu.org/wiki/Green-Button), nested within Accordions for each academic year.
+![image](https://user-images.githubusercontent.com/63597895/219337931-f6c0e8c5-9b01-49a9-bcdf-a5bd6f673e92.png)
 
 <details><summary> 💡 Pro tip: how to make it much easier to edit Green Buttons within Accordions</summary> 
 
@@ -43,7 +44,9 @@ But there is a way to edit the contents of accordions. This is done by **tempora
 
 </details>
 
-![image](https://user-images.githubusercontent.com/63597895/219337931-f6c0e8c5-9b01-49a9-bcdf-a5bd6f673e92.png)
 
+### Storing Council papers for the long term
 
-The SU operates a Sharepoint folder where important documents are stored in a future-proof, reliable manner. Any important file, such as Council or Board minutes, must be stored in this sharepoint as well as on the website.
+The SU operates a Sharepoint folder where important documents are stored in a future-proof, reliable manner. Documents should not be stored only on the website, as then they are vulnerable to being accidentally lost, deleted or overwritten as the website evolves.
+
+**Any important file, such as Council or Board minutes, must be stored in this sharepoint as well as on the website.**
