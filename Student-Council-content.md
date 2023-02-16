@@ -10,24 +10,14 @@ The page contents are implemented as follows:
 
 | Section     | Method|
 | ----------- | ----------- |
-| What is student council? | Simple text|
-| Link to page for next Council meeting| Pink Button |
+| What is student council? | Simple text |
+| Link to page for next Council meeting | Pink Button |
 | Upcoming Student Council meetings | White Button widget showing events |
 | Steering Committee | [Green Button](https://github.com/Oxford-SU/oxfordsu.org/wiki/Green-Button) |
 | Link archive of Council minutes | Pink Button |
 
-## Index of upcoming meetings
 
 
-# Template page
-
-
-
-## Index of upcoming meetings
-
-
-
-# Minutes of past meetings
 
 Note that while Council documents are uploaded to the website so members can access them, this is not a long-term storage solution for such files. 
 
