@@ -26,7 +26,8 @@ Note that while Council documents are uploaded to the website so members can acc
 
 The archive uses [Green Button](https://github.com/Oxford-SU/oxfordsu.org/wiki/Green-Button), nested within Accordions for each academic year.
 
-Pro tip: to make it much easier to edit Green Buttons within Accordions, temporarily deactivate the CSS and JavaScript that powers the Accordions. This is done by:
+<details><summary>Pro tip: how to make it much easier to edit Green Buttons within Accordions</summary> 
+Temporarily deactivate the CSS and JavaScript that powers the Accordions. This is done by:
 
 * Going to the CSS tab
 * Selecting all of the CSS
@@ -35,7 +36,7 @@ Pro tip: to make it much easier to edit Green Buttons within Accordions, tempora
 * Saving the page - it will be temporarily non-functional to all users
 * Making the changes in the WYSIWYG editor
 * Reversing the above by using Ctrl + / on all CSS and Javascript again
-
+</display>
 ![image](https://user-images.githubusercontent.com/63597895/219337931-f6c0e8c5-9b01-49a9-bcdf-a5bd6f673e92.png)
 
 
