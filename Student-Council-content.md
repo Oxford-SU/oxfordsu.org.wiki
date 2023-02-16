@@ -8,13 +8,13 @@ This page should only be updated a few times a year - for example, when the memb
 
 The page contents are implemented as follows:
 
-| Section     | Method|
-| ----------- | ----------- |
-| What is student council? | Simple text |
-| Link to page for next Council meeting | Pink Button |
-| Upcoming Student Council meetings | White Button widget showing events* |
-| Steering Committee | [Green Button](https://github.com/Oxford-SU/oxfordsu.org/wiki/Green-Button) |
-| Link archive of Council minutes | Pink Button |
+| Section | Method | Updated |
+| --- | --- | --- |
+| What is student council? | Simple text | Very rarely |
+| Link to page for next Council meeting | Pink Button | Immediately after each Council meeting |
+| Upcoming Student Council meetings | White Button widget showing events* | Automatically, once event is created |
+| Steering Committee | [Green Button](https://github.com/Oxford-SU/oxfordsu.org/wiki/Green-Button) | Whenever membership changes |
+| Link archive of Council minutes | Pink Button | When a new academic year begins |
 
 
 
