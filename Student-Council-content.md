@@ -12,14 +12,26 @@ The page contents are implemented as follows:
 | ----------- | ----------- |
 | What is student council? | Simple text |
 | Link to page for next Council meeting | Pink Button |
-| Upcoming Student Council meetings | White Button widget showing events |
+| Upcoming Student Council meetings | White Button widget showing events* |
 | Steering Committee | [Green Button](https://github.com/Oxford-SU/oxfordsu.org/wiki/Green-Button) |
 | Link archive of Council minutes | Pink Button |
 
 
 
 
+# Council meeting page template
 
+To simplify the creation of pages for each Council meeting, a generic template has been created here. 
+
+## The numbers, what do they mean?
+
+There are typically twelve meetings of Student Council each academic year. These are referred to by a six-character code that notes the _year_, _term_ and _week_ of the meeting.
+
+* Year: Last two digits of the calendar year
+* Term: MT for Michaelmas term, HT for Hilary and TT for Trinity
+* Week: the number of the week that meeting takes place in, followed by w.
+
+For example, 23ht7w means "the Student Council that took place in Week 7 of Hilary Term, 2023".
 
 
 # Archive 
