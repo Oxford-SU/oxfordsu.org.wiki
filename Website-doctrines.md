@@ -4,15 +4,17 @@ Some are good practice across the SU sector and websites in general; some are sp
 
 Please add to this list when new rules of thumb emerge.
 
-### Don't Repeat Yourself 
+## The website is for our members, not staff or officers
+
+## Don't Repeat Yourself 
 
 * Use what already exists. Try not to create new CSS files, scripts, or page templates - for example - unless you _really_ have to.
+* Reuse existing code snippets - or even better, store the code snippet in one place and refer to it, rather than duplicating
 
-### Keep CSS under control - proactively manage and 'garden' the CSS files. Fewer is better.
+## Keep it simple
 
-### Reuse existing designs
+* Keep CSS under control - proactively manage and 'garden' the CSS files. Fewer is better.
 
-### The website is for the student, not the SU staff member
 
 
 
