@@ -5,6 +5,8 @@ Some are good practice across the SU sector and websites in general; some are sp
 Please add to this list when new rules of thumb emerge.
 
 ## The website is for our members, not staff or officers
+For a lot of members, the website **is** Oxford SU. They may never enter the building or meet a staff member, which means
+
 
 ## Don't Repeat Yourself 
 
