@@ -2,7 +2,10 @@ Here is a simple flow chart:
 
 ```mermaid
 graph TD;
-    A-->B;
+    Homepage-->About Us;
+    Homepage-->What's On;
+    Homepage-->Representation;
+    Homepage-->Get Involved;
     A-->C;
     B-->D;
     C-->D;
