@@ -57,7 +57,7 @@ If you’re not sure which section it falls into, that might be a sign your cont
 
 If you pick a good top-level menu, take a look at its second-level menu options. That’s the ones in the dropdown, such as:
 
-![image](https://user-images.githubusercontent.com/119948648/207596874-a98339c8-6853-4381-a2d7-0fb520a3ecbd.png)
+![image](https://user-images.githubusercontent.com/63597895/222702640-849c404d-53be-439b-b263-e927f1dd3333.png)
 
 Pick either a top- or second-level page to be the ‘parent’ of your new page.
 
