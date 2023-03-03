@@ -12,6 +12,8 @@ Our website is provided by MSL, and many of the most common tasks are explained 
 
 * Creating a [new page](https://github.com/Oxford-SU/oxfordsu.org/wiki/Creating-a-new-page)
 * Creating a blog or news article
+* Creating a news article
+* Adding a redirect, aka short URL
 
 ## How to use
 
