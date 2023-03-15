@@ -1,8 +1,12 @@
 # Maintaining Oxford SU's digital systems
 
-Here you will find simple, accessible instructions for working on oxfordsu.org.
+Oxford SU is an organisation that relies on great people - student volunteers, elected officers, and staff.
 
-Our website is provided by MSL, and many of the most common tasks are explained in MSL's own [Knowledge Base](https://knowledge.ukmsl.com/login/?redirect=%2fkb%2f). This Wiki explains features that are specific to Oxford SU, such as:
+But people can't do everything alone; we also rely on a set of digital systems that allow us to manage our core services. This wiki documents these systems, enabling staff to easily and sustainably manage and develop these services.
+
+Our website is provided by MSL, and many of the most common tasks are explained in MSL's own [Knowledge Base](https://knowledge.ukmsl.com/login/?redirect=%2fkb%2f). 
+
+This Wiki explains features that are specific to Oxford SU, such as:
 
 * The CSS files that implement our branding
 * Bespoke JavaScript codes that power features such as accordions or on-brand pop-ups
