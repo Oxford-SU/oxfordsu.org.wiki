@@ -85,6 +85,8 @@ and paste it into the CSS tab of the page you're updating:
 
 # Step two: the content you want on the page
 
+Copy the following HTML code:
+
 ```html
 <div class="accordions">
 
@@ -160,6 +162,11 @@ and paste it into the CSS tab of the page you're updating:
 
 </div>
 ```
+and paste it into the Content tab of the page you're editing.
+
+This has to be pasted into the 'Source' version of the page, as shown here:
+
+![image](https://user-images.githubusercontent.com/63597895/225325734-3c89154a-5b32-4d0e-bbc5-f169076a43dd.png)
 
 
 # Step three: The JavaScript
