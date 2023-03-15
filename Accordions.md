@@ -85,6 +85,28 @@ and paste it into the CSS tab of the page you're updating:
 
 # Step two: the content you want on the page
 
+```html
+<div class="accordion-item">
+
+    <div class="accordion-title" data-tab="item3">
+
+      <h2>Accordion 3 <i class="fa fa-chevron-down" aria-hidden="true"></i></h2>
+
+    </div>
+
+    <div class="accordion-content" id="item3">
+
+      <p>
+
+        Accordion 4: Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.
+
+      </p>
+
+    </div>
+
+  </div>
+```
+
 
 # Step three: The JavaScript
 
