@@ -1,4 +1,4 @@
-**Maintaining our website, and its underlying digital systems, is a team effort. **
+**Maintaining our website, and its underlying digital systems, is a team effort.**
 
 A few broad rules of thumb will help us understand how the website should be viewed and understood.
 
