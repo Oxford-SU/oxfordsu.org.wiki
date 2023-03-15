@@ -86,7 +86,53 @@ and paste it into the CSS tab of the page you're updating:
 # Step two: the content you want on the page
 
 ```html
-<div class="accordion-item">
+<div class="accordions">
+
+  <div class="accordion-item">
+
+    <div class="accordion-title" data-tab="item1">
+
+      <h2>Accordion 1 <i class="fa fa-chevron-down" aria-hidden="true"></i></h2>
+
+    </div>
+
+    <div class="accordion-content" id="item1">
+
+      <p>
+
+        Accordion 1: Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.
+
+      </p>
+
+    </div>
+
+  </div>
+
+ 
+
+  <div class="accordion-item">
+
+    <div class="accordion-title" data-tab="item2">
+
+      <h2>Accordion 2 <i class="fa fa-chevron-down" aria-hidden="true"></i></h2>
+
+    </div>
+
+    <div class="accordion-content" id="item2">
+
+      <p>
+
+        Accordion 2: Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.
+
+      </p>
+
+    </div>
+
+  </div>
+
+ 
+
+  <div class="accordion-item">
 
     <div class="accordion-title" data-tab="item3">
 
@@ -98,13 +144,21 @@ and paste it into the CSS tab of the page you're updating:
 
       <p>
 
-        Accordion 4: Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.
+        Accordion 3: Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.
 
       </p>
 
     </div>
 
+ 
+
+<!-- Add a new accordion item here -->
+
+ 
+
   </div>
+
+</div>
 ```
 
 
