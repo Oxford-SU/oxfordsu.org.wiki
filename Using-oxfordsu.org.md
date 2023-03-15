@@ -1,4 +1,4 @@
-# Welcome to the oxfordsu.org wiki!
+# oxfordsu.org is the public face of Oxford SU.
 
 Here you will find simple, accessible instructions for working on oxfordsu.org.
 
