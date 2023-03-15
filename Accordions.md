@@ -19,7 +19,7 @@ Don't worry, all you need to do is copy and paste.
 
 First of all, copy this CSS snippet:
 
-`
+```
 .accordions {
     margin: 20px auto;
 }
@@ -74,7 +74,7 @@ First of all, copy this CSS snippet:
 .accordion-item .accordion-content p {
     margin: 0;
 }
-`
+```
 
 
 
