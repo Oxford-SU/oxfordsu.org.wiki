@@ -168,6 +168,7 @@ This has to be pasted into the 'Source' version of the page, as shown here:
 
 ![image](https://user-images.githubusercontent.com/63597895/225325734-3c89154a-5b32-4d0e-bbc5-f169076a43dd.png)
 
+If you save the page and look at the Content tab again, you should now see the accordion, with placeholder text. Feel free to update it.
 
 # Step three: The JavaScript
 
@@ -199,6 +200,30 @@ and paste it into the JavaScript tab of the page editor:
 ![image](https://user-images.githubusercontent.com/63597895/225323284-4b82b5fa-a938-4710-967a-a0dcbe02ed1c.png)
 
 Don't forget to save!
+
+## What if I need more than three accordions?
+
+```html
+<div class="accordion-item">
+
+    <div class="accordion-title" data-tab="item4">
+
+      <h2>Accordion 4 <i class="fa fa-chevron-down" aria-hidden="true"></i></h2>
+
+    </div>
+
+    <div class="accordion-content" id="item4">
+
+      <p>
+
+        Accordion 4: Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.
+
+      </p>
+
+    </div>
+
+  </div>
+```
 
 ## A tip for updating existing accordions
 
