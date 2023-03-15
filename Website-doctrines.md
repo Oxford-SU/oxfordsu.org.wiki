@@ -14,8 +14,8 @@ Constant maintenance and attention is required to keep it neat, clean and up-to-
 
 For a lot of members, the website **is** Oxford SU. They may never enter the building or meet a staff member, which means their experience on the website will shape their view of the SU.
 
-* If the website's awkward or buggy, that's what they will think of the SU as a whole
-* If the website's broken, they'll think the SU is broken
+* If the website's awkward or buggy, that's what they will think of the SU as a whole.
+* If the website's broken, they'll think the SU is broken.
 * If the website is slick, smooth and up-to-date, that will increase the likelihood of people perceiving the SU positively.
 
 ## Website users aren't there for fun, they're there to get things done and leave
@@ -37,7 +37,7 @@ Know the difference!
 ## Don't Repeat Yourself 
 
 * Use what already exists. Try not to create new CSS files, scripts, or page templates - for example - unless you _really_ have to.
-* Reuse existing code snippets - or even better, store the code snippet in one place and refer to it, rather than duplicating
+* Reuse existing code snippets - or even better, store the code snippet in one place and refer to it, rather than duplicating.
 
 ## Keep it simple
 
