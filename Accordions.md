@@ -1,4 +1,4 @@
-# Accordions
+# When to use an accordion
 
 Accordions are used when a page contains so much information that it risks being too long or visually complex for comfortable use. 
 
@@ -10,4 +10,72 @@ Examples of accordions on oxfordsu.org:
 | --- | --- |
 | Council minutes archive | ![image](https://user-images.githubusercontent.com/63597895/225321036-ebb77f36-5f30-4098-894b-daad47514970.png) |
 | Living sustainably | ![image](https://user-images.githubusercontent.com/63597895/219342353-d2453073-bf7d-494e-8b21-e1d85a01260b.png) |
+
+# How to use accordions
+
+You will need to add three bits of code to the specific page you are editing: one bit of CSS, a little bit of HTML, and one bit of JavaScript - in that order.
+
+Don't worry, all you need to do is copy and paste.
+
+First of all, copy this CSS snippet:
+
+`
+.accordions {
+    margin: 20px auto;
+}
+
+.accordion-item {
+    background-color: #f9f9f9;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.accordion-item .accordion-title {
+    cursor: pointer;
+    padding: 20px;
+    transition: all 0.4s;
+    border-radius: 5px 5px 0 0;
+}
+
+.accordion-item .accordion-title.active-title {
+    background-color: #04b8d8;
+    color: #fff;
+}
+
+.accordion-item .accordion-title h2 {
+    margin: 0;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.accordion-item .accordion-title i.fa-chevron-down {
+    transform: rotate(0);
+    transition: 0.4s;
+}
+
+.accordion-item .accordion-title i.fa-chevron-down.chevron-top {
+    transform: rotate(-180deg);
+}
+
+.accordion-item .accordion-content {
+    display: none;
+    line-height: 1.7;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 0 0 5px 5px;
+}
+
+.accordion-item .accordion-content.active {
+    display: block;
+}
+
+.accordion-item .accordion-content p {
+    margin: 0;
+}
+`
+
+
+
 
