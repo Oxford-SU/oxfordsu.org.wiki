@@ -17,17 +17,19 @@ You will need to add three bits of code to the specific page you are editing: on
 
 Don't worry, all you need to do is copy and paste.
 
-## Step one: the CSS
+# Step one: the CSS
 
-First of all, copy this CSS snippet:
+First of all, copy this CSS snippet. It uses the SU's brand colours and styles.
 
 ```css
+
+
 .accordions {
     margin: 20px auto;
 }
 
 .accordion-item {
-    background-color: #f9f9f9;
+    background-color: #fff;
     margin-bottom: 20px;
     border: 1px solid #ddd;
     border-radius: 5px;
@@ -41,8 +43,8 @@ First of all, copy this CSS snippet:
 }
 
 .accordion-item .accordion-title.active-title {
-    background-color: #04b8d8;
-    color: #fff;
+    background-color: #00c7b2;
+    color: #f3f3f4;
 }
 
 .accordion-item .accordion-title h2 {
@@ -75,6 +77,9 @@ First of all, copy this CSS snippet:
 
 .accordion-item .accordion-content p {
     margin: 0;
+    font-size: 1.2rem;
+}
+    
 }
 ```
 
