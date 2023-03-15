@@ -117,4 +117,15 @@ and paste it into the JavaScript tab of the page editor:
 
 Don't forget to save!
 
+## A tip for updating existing accordions
+
+Editing the content of existing accordions can be made a lot easier by temporarily deactivating the JavaScript. 
+
+You can do this in two ways - by either deleting the entire JavaScript code snippet (as long as you put it back!), or by temporarily 'commenting it out'. You do that by selecting the code, and pressing Ctrl-/. This 'greys out' the JavaScript. Pressing the same keys will reverse the process.
+
+If you delete or 'comment out' the JavaScript, then save & publish the page, you will get a much easier-to-edit experience when updating the page's content. The page will temporarily look broken to users, but this is acceptable if it only lasts a few minutes.
+
+**Just don't forget to restore the JavaScript and save the page!**
+
+
 
