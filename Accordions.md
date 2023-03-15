@@ -76,6 +76,9 @@ First of all, copy this CSS snippet:
 }
 ```
 
+and paste it into the CSS tab of the page you're updating:
+
+![image](https://user-images.githubusercontent.com/63597895/225322331-5af02295-cc5e-4730-921e-ec9483108c30.png)
 
 
 
