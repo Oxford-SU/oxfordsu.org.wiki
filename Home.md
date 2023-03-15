@@ -7,7 +7,6 @@ But people can't do everything alone; we also rely on a set of digital systems t
 This wiki documents these systems, enabling staff to easily and sustainably manage and develop these services.
 
 |   Updating the Clubs & Societies index  |      Creating accordions     | Green Button |
-|:---------------------------------------:|:----------------------------:|:------------:|
 | Updating the Training & Resources index |     Updating the Homepage    | White Button |
 |   Updating Advice & Wellbeing content   | Updating the rotating banner |  Pink Button |
 |                                         |                              |              |
