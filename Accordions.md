@@ -203,6 +203,16 @@ Don't forget to save!
 
 ## What if I need more than three accordions?
 
+If you look at the HTML snippet, you'll see a line that says `<!-- Add a new accordion item here -->`. 
+
+If you replace that with the below snippet, you will get a fourth accordion. This can be repeated as many times as you want.
+
+You will need to make two simple tweaks. There's a little bit of the code that says `data-tab="item4">` - this appears twice per accordion. All you need to do is increase that number by one. So 
+
+* for the fifth accordion, make it `data-tab="item5">`, twice. 
+* for the sixth accordion, make it `data-tab="item6">`, twice
+* and so forth.
+
 ```html
 <div class="accordion-item">
 
