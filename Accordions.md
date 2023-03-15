@@ -88,6 +88,8 @@ and paste it into the CSS tab of the page you're updating:
 
 # Step three: The JavaScript
 
+Copy the following:
+
 ```js
 $(document).ready(function(){
     $(".accordion-title").click(function(e){
@@ -108,5 +110,11 @@ $(document).ready(function(){
     });
 });
 ```
+
+and paste it into the JavaScript tab of the page editor:
+
+![image](https://user-images.githubusercontent.com/63597895/225323284-4b82b5fa-a938-4710-967a-a0dcbe02ed1c.png)
+
+Don't forget to save!
 
 
