@@ -17,9 +17,11 @@ You will need to add three bits of code to the specific page you are editing: on
 
 Don't worry, all you need to do is copy and paste.
 
+## Step one: the CSS
+
 First of all, copy this CSS snippet:
 
-```
+```css
 .accordions {
     margin: 20px auto;
 }
@@ -80,5 +82,14 @@ and paste it into the CSS tab of the page you're updating:
 
 ![image](https://user-images.githubusercontent.com/63597895/225322331-5af02295-cc5e-4730-921e-ec9483108c30.png)
 
+
+# Step two: the content you want on the page
+
+
+# Step three: The JavaScript
+
+```
+
+```
 
 
