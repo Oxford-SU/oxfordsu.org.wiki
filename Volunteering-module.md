@@ -15,6 +15,6 @@ Key terms are defined as follows:
 | Term  | Definition |
 | ------------- | ------------- |
 | Provider  | An organisation that has applied for, and received, permission from Oxford SU to provide volunteering opportunities to our members  |
-| Skills | Content  |
+| Opportunity | A specific volunteering placement put forward by a provider|
 | Term | Content  |
 | Term | Content  |
