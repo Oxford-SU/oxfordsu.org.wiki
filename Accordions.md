@@ -87,6 +87,7 @@ and paste it into the CSS tab of the page you're updating:
 
 ![image](https://user-images.githubusercontent.com/63597895/225322331-5af02295-cc5e-4730-921e-ec9483108c30.png)
 
+[The definitive CSS code for accordions can be found here.](https://github.com/Oxford-SU/oxfordsu.org/blob/main/accordion/accordion.css)
 
 # Step two: the content you want on the page
 
