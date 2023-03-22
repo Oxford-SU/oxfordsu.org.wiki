@@ -1,7 +1,5 @@
 # When to use an accordion
 
-https://github.com/Oxford-SU/oxfordsu.org/blob/ae3b7bedd38e68a720aa06c4c9431179c5737a1c/accordion/accordion.css#L1-L57
-
 Accordions are used when a page contains so much information that it risks being too long or visually complex for comfortable use. 
 
 Accordions enable the user to navigate content easily by seeing only the 'top level' sections of information, and then being able to 'open' the accordion with the information they want. Only one accordion can be open at a time; when a new one is selected, the previous one closes automatically.
