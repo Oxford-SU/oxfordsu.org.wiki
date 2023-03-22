@@ -6,11 +6,7 @@ This platform makes use of the [Volunteering module](https://www.ukmsl.com/uk-fu
 
 This section aims to document how this software solution is implemented and maintained. 
 
-# Architecture
-
-The base data used by the module is the same as other student-facing services: the daily feed of membership data sent by the university to the website.
-
-Key terms are defined as follows:
+## Definitions
 
 | Term  | Definition |
 | ------------- | ------------- |
@@ -18,3 +14,10 @@ Key terms are defined as follows:
 | Opportunity | A specific volunteering placement put forward by a provider|
 | Term | Content  |
 | Term | Content  |
+
+# Architecture
+
+The base data used by the module is the same as other student-facing services: the daily feed of membership data sent by the university to the website.
+
+
+
