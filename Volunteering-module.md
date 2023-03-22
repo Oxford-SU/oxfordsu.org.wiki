@@ -4,6 +4,8 @@ Oxford SU provides a platform on which third-party organisations can promote vol
 
 This platform makes use of the [Volunteering module](https://www.ukmsl.com/uk-further-education-institution/volunteering-skills-and-employability/) offered by MSL.
 
+
+
 This section aims to document how this software solution is implemented and maintained. 
 
 ## Definitions
@@ -12,8 +14,8 @@ This section aims to document how this software solution is implemented and main
 | ------------- | ------------- |
 | Provider  | An organisation that has applied for, and received, permission from Oxford SU to provide volunteering opportunities to our members  |
 | Opportunity | A specific volunteering placement put forward by a provider|
-| Term | Content  |
-| Term | Content  |
+| Term | Content |
+| Term | Content |
 
 # Architecture
 
