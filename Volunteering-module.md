@@ -10,9 +10,11 @@ This section aims to document how this software solution is implemented and main
 
 The base data used by the module is the same as other student-facing services: the daily feed of membership data sent by the university to the website.
 
-The volunteering module makes use of providers and opportunities.
+Key terms are defined as follows:
 
 | Term  | Definition |
 | ------------- | ------------- |
 | Provider  | An organisation that has applied for, and received, permission from Oxford SU to provide volunteering opportunities to our members  |
-| Opportunity  | A specific volunteering opportunity put forward by a provider  |
+| Skills | Content  |
+| Term | Content  |
+| Term | Content  |
